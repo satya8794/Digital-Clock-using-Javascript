@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url("https://thumbs.dreamstime.com/b/sunrise-dramatic-blue-sky-orange-sun-rays-breaking-clouds-nature-background-hope-concept-110818674.jpg")
+    no-repeat;
+    background-size: cover;
+}
+.clock{
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1),
+    0px 10px 20px rgba(0,0,0,0.7);
+    height: 25vh;
+    border-radius: 16px;
+    padding: 20px;
+}
+.clock h1{
+    font-size: 3.5rem;
+    font-weight: 600;
+}
+.clock span{
+    position: relative;
+    top: -10%;
+    margin-left: 5px;   
+    font-size: 20px;
+    font-weight: 700;
+    color: blue;
+}
+
+.clock h2{
+    font-size: 2rem;
+    margin-top: 5px;
+    margin-left: 10px;
+    font-weight: 600;
+    color:red;
+}
